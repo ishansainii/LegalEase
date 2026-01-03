@@ -1,0 +1,186 @@
+/* styles.css */
+
+.background-image {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('cool-background.png'); /* Replace 'your-image.jpg' with the path to your background image */
+    background-size: cover;
+    background-position: center;
+}
+
+
+.heading-container {
+    display: flex; /* Use flexbox for side-by-side layout */
+    justify-content: center; /* Center the heading horizontally */
+    align-items: center; /* Center the heading vertically */
+    height: 100%; /* Ensure the container takes up the full height of the viewport */
+}
+header {
+    position: relative;
+    top: 20px; /* Adjust as needed */
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    color: white;
+    font-size: 2rem;
+}
+
+
+.content {
+    position: relative;
+    z-index: 1;
+    display: flex; /* Use flexbox for side-by-side layout */
+    flex-direction: column; /* Stack child elements vertically */
+    align-items: center; /* Center child elements horizontally */
+    margin-top: 100px; /* Adjusted the margin-top value */
+}
+
+.text-box-container {
+    position: relative;
+    display: flex; /* Flex container for buttons and text boxes */
+    justify-content: space-around; /* Adjust the space between elements */
+    align-items: center; /* Align elements vertically in the center */
+    margin-top: 50px; /* Adjusted margin */
+}
+.text-box {
+    width: 600px;
+    height: 400px;
+    padding: 10px;
+    margin: 0 50px; /* Space between text boxes */
+    border: 5px solid #0e69af;
+    border-radius: 7px;
+    font-size: 1rem;
+    resize: none; /* Prevent resizing */
+}
+
+.btn {
+    position: absolute;
+    bottom: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.btn-upload {
+    
+    left: 200px;
+    transform: translateX(-50%); 
+    /* Increased padding for larger button size */
+    padding: 15px 25px; 
+    background-color: #007bff; 
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    /* Smooth transition on hover */
+    transition: background-color 0.3s ease; 
+    /* Increased font size */
+    font-size: 1.2rem; 
+
+}
+
+
+
+.btn:hover {
+    background-color: #0056b3; /* Darker shade of blue on hover */
+}
+
+.btn-submit {
+    right: 750px;
+    transform: translateX(-50%);
+    padding: 15px 25px; /* Increased padding for larger button size */
+    background-color: #007bff; /* Blue color */
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+    font-size: 1.2rem; /* Increased font size */
+}
+
+.text_audio{
+    padding: 15px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+
+}
+.text_audio {
+    margin-left:840px; /* Adjust space as needed */
+    bottom: 165px;
+    z-index: 9999;
+}
+
+.translate {
+    padding: 15px 25px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: background-color 0.3s ease;
+}
+.translate {
+    margin-left:1280px; /* Adjust space as needed */
+    bottom: 165px;
+    z-index: 9999;
+}
+.btn:hover {
+    background-color: #0056b3; /* Darker shade of blue on hover */
+}
+
+.btn-upload {
+    left: 160px;
+    transform: translateX(-50%);
+    padding: 15px 25px; /* Increased padding for larger button size */
+    background-color: #007bff; /* Blue color */
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: background-color 0.3s ease; /* Smooth transition on hover */
+    font-size: 1.2rem; /* Increased font size */
+}
+
+#chatbot-icon {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000; /* Makes sure it stays on top of other content */
+}
+
+#chatbot-icon img {
+    width: 100px; /* Adjust size as necessary */
+    height: auto;
+    cursor: pointer; /* Indicates the icon is clickable */
+}
+
+#uploadForm {
+    position: relative; /* Ensure the form's position can be adjusted */
+    z-index: 9999; /* Set a high z-index to bring it to the front */
+    color: white;
+}
+
+/* Move the button to the right */
+#fileInput {
+    margin-left: 250px; /* Adjust the value as needed */
+    background-color: #007bff; /* Set the button color to blue */
+    color: white; /* Text color for better contrast */
+    padding: 10px 20px; /* Add some padding for better aesthetics */
+    border: none; /* Remove the default border */
+    border-radius: 7px; /* Optionally, add rounded corners */
+    cursor: pointer; /* Change the cursor to a pointer to indicate it's clickable */
+}
+
+#fileInput:hover {
+    background-color: #0056b3; /* Change color on hover */
+}

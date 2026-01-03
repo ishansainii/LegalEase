@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "9000:9000"
+    environment:
+      - SECRET_KEY=${SECRET_KEY}
+      - MODEL_PATH=${MODEL_PATH:-saved_model}
+      - UPLOAD_FOLDER=app/static/files
+    volumes:
+      - ./app/static/files:/app/app/static/files
+      - ./saved_model:/app/saved_model
+
+  chatbot:
+    build: ./GEMINI_chatbot
+    ports:
+      - "8501:8501"
+    environment:
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    volumes:
+      - ./GEMINI_chatbot/faiss_index:/app/faiss_index
